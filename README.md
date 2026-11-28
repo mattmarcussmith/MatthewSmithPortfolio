@@ -1,41 +1,85 @@
 # Matthew Smith Portfolio
 
-A static Angular portfolio website built to present my background as a .NET Software Engineer, highlight my technical experience, and showcase a full-stack portfolio project focused on Angular and ASP.NET Core Web API development.
+A professional Angular portfolio focused on data engineering, Microsoft Fabric, Azure Databricks, lakehouse architecture, and enterprise data delivery.
 
 ## Purpose
 
-This portfolio provides a direct professional URL for job applications and gives employers a concise view of my technical background, resume, education, certifications, and project work.
+The portfolio provides a direct professional URL for job applications and presents:
 
-## Featured Project
+- Data engineering experience
+- Microsoft Fabric and Azure Databricks expertise
+- Education and professional certifications
+- Data platform architecture
+- Resume and professional recommendations
+- Contact information
 
-### Workforce Operations Platform
+## Professional Focus
 
-Workforce Operations Platform is a portfolio project built around a realistic internal business need: helping HR and department managers centralize workforce data, track employee status, manage leave visibility, and control role-based access.
+Matthew Smith is a Data Engineering Consultant with experience delivering modern lakehouse solutions for enterprise environments.
 
-The project is designed to demonstrate practical full-stack capability through a business problem that reflects common enterprise application patterns.
+The portfolio emphasizes:
 
-Planned technical scope:
-
-- Angular frontend
-- TypeScript
-- Bootstrap
-- ASP.NET Core Web API
-- Entity Framework Core
-- SQLite
-- Microsoft Entra ID authentication
-- Postman authentication validation
-- Swagger/OpenAPI endpoint testing
+- Microsoft Fabric
+- Azure Databricks
+- Python
+- Apache Spark
+- SQL
+- Data Factory
+- Bronze, Silver, Gold, and reporting layers
+- ERP and API integration
+- Automated data delivery
+- Azure Key Vault
+- Medallion architecture
+- Data quality and maintainability
 
 ## Portfolio Sections
 
-- Hero
-- About
-- Featured Project
-- Project Details
-- Education & Certification
-- Contact
+- **Hero:** Data engineering positioning, key technologies, and professional credentials
+- **Experience:** Consulting, lakehouse, integration, and stakeholder delivery
+- **Architecture:** Bronze, Silver, Gold, and Report layers
+- **Education:** Master’s and bachelor’s degrees
+- **Certifications:** Microsoft, CompTIA, and SAFe credentials
+- **Contact:** Email, LinkedIn, GitHub, and professional documents
 
-## Tech Stack
+## Architecture Approach
+
+### Bronze
+
+Captures raw source data for traceability and historical retention.
+
+### Silver
+
+Cleans, validates, and conforms data to shared business definitions.
+
+### Gold
+
+Creates trusted, modeled datasets for analytics and reporting.
+
+### Report
+
+Delivers dashboards and decision-ready business insights.
+
+## Professional Credentials
+
+- Microsoft Certified: Fabric Data Engineer Associate
+- Microsoft Certified: Azure Databricks Data Engineer Associate
+- CompTIA Security+
+- Certified SAFe® 6 Agilist
+- Master of Science in Software Engineering
+- Bachelor of Science in Software Engineering
+
+## Experience Areas
+
+- Microsoft Fabric data platform delivery
+- Lakehouse and medallion architecture
+- ERP and OData API integration
+- Automated Google Drive reporting delivery
+- Azure Key Vault credential management
+- Requirements discovery and environment assessment
+- Stakeholder and client collaboration
+- Data quality and maintainable solution design
+
+## Technology Stack
 
 - Angular
 - TypeScript
@@ -43,30 +87,28 @@ Planned technical scope:
 - CSS
 - Node.js
 - npm
+- Microsoft Fabric
+- Azure Databricks
+- Python
+- Apache Spark
+- SQL
+- Azure Data Factory
 
 ## Project Structure
 
 ```text
-MatthewSmithPortfolio
-├── public
-│   ├── files
-│   │   └── matthew-smith-resume.pdf
-│   └── images
-│       ├── matthew-smith-headshot.jpg
-│       ├── workforce-operations-thumbnail.jpg
-│       ├── masters-degree.jpg
-│       ├── bachelors-degree.jpg
-│       └── matthew-smith-connect.jpg
-├── src
-│   ├── app
-│   │   ├── sections
-│   │   │   ├── about
-│   │   │   ├── contact
-│   │   │   ├── education
-│   │   │   ├── header
-│   │   │   ├── hero
-│   │   │   ├── project
-│   │   │   └── project-detail
+MatthewSmithPortfolio/
+├── public/
+│   ├── files/
+│   └── images/
+├── src/
+│   ├── app/
+│   │   ├── sections/
+│   │   │   ├── contact/
+│   │   │   ├── education/
+│   │   │   ├── header/
+│   │   │   ├── hero/
+│   │   │   └── project-detail/
 │   │   ├── app.css
 │   │   ├── app.html
 │   │   ├── app.ts
